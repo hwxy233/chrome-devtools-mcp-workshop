@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a93de65a-5690-4ada-8ea4-d7e9ffb2fd0d" name="Changes" comment="Feature: init.">
+    <list default="true" id="a93de65a-5690-4ada-8ea4-d7e9ffb2fd0d" name="Changes" comment="Feature: Refine styles in `style.css`, remove unused links in `index.html` and `about-v.html`, clean up `.idea/workspace.xml`.">
+      <change afterPath="$PROJECT_DIR$/.github/workflows/deploy.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/about-v.html" beforeDir="false" afterPath="$PROJECT_DIR$/about-v.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/css/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/robots.txt" beforeDir="false" afterPath="$PROJECT_DIR$/robots.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,7 +73,7 @@
       <workItem from="1762696523663" duration="61000" />
       <workItem from="1762696594894" duration="2407000" />
       <workItem from="1762737825068" duration="152000" />
-      <workItem from="1762737996293" duration="4622000" />
+      <workItem from="1762737996293" duration="5635000" />
     </task>
     <task id="LOCAL-00001" summary="Feature: init.">
       <option name="closed" value="true" />
@@ -92,7 +91,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762741955800</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Feature: Refine styles in `style.css`, remove unused links in `index.html` and `about-v.html`, clean up `.idea/workspace.xml`.">
+      <option name="closed" value="true" />
+      <created>1762742861918</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1762742861918</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -111,6 +118,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Feature: init." />
-    <option name="LAST_COMMIT_MESSAGE" value="Feature: init." />
+    <MESSAGE value="Feature: Refine styles in `style.css`, remove unused links in `index.html` and `about-v.html`, clean up `.idea/workspace.xml`." />
+    <option name="LAST_COMMIT_MESSAGE" value="Feature: Refine styles in `style.css`, remove unused links in `index.html` and `about-v.html`, clean up `.idea/workspace.xml`." />
   </component>
 </project>
