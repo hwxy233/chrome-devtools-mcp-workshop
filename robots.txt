@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://<YOUR_USERNAME>.github.io/chrome-devtools-mcp-workshop/sitemap.xml

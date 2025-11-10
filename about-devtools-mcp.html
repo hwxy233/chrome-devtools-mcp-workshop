@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>什么是 DevTools MCP？| V 的赛博工作台</title>
+  <meta name="description" content="介绍 Model Context Protocol（MCP）与 Chrome DevTools MCP Server 在自动化调试中的应用。"/>
+  <meta property="og:title" content="什么是 DevTools MCP？"/>
+  <meta property="og:description" content="MCP 在 Chrome DevTools 的落地与能力示例。"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;800&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="返回首页">
+      <span class="brand__logo" aria-hidden="true"></span>
+      <span class="brand__name">V · DevFest Workshop</span>
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a class="nav__link" href="about-gdg-devfest.html">关于 GDG & DevFest</a>
+      <a class="nav__link" href="about-devtools-mcp.html" aria-current="page">DevTools MCP</a>
+      <a class="nav__link" href="about-v.html">关于我</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="kicker">DevTools</div>
+      <h1 class="h1">Model Context Protocol · DevTools MCP Server</h1>
+      <p class="subtitle">MCP 让工具与 AI 以统一方式互通；DevTools MCP Server 则把浏览器作为“可编排的工具”，实现自动化调试与可视验证。</p>
+      <div class="hero__meta">
+        <div class="meta__item"><span class="badge">自动化 · 可观测 · 安全边界</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid">
+      <article class="card prose">
+        <h3>MCP 是什么？</h3>
+        <p>MCP（Model Context Protocol）是一种让模型与外部工具/数据以标准方式连接的协议。它强调能力的声明、权限的边界与可审计的调用过程。</p>
+        <ul>
+          <li>标准化接口：降低对接成本</li>
+          <li>安全边界：显式能力、可控权限</li>
+          <li>可观测：记录调用、便于回放与审计</li>
+        </ul>
+      </article>
+      <article class="card prose">
+        <h3>DevTools MCP Server 能做什么？</h3>
+        <p>通过 MCP 控制 Chrome DevTools，完成以下自动化与调试任务：</p>
+        <ul>
+          <li>导航、点击、填写表单、上传文件</li>
+          <li>注入脚本与样式，读取 DOM/样式计算值</li>
+          <li>捕获性能 Trace、网络请求、无障碍树快照</li>
+          <li>截图与可视化对比，辅助回归验证</li>
+        </ul>
+      </article>
+      <article class="card prose">
+        <h3>示例：注入样式并刷新验证</h3>
+        <p>在 Workshop 中，我们通过 MCP 注入样式、点击、填写并提交表单，然后刷新页面核验效果：</p>
+        <pre><code>// 伪代码（接近我们在会上的操作）
+await devtools.evaluateScript(`
+  const css = document.createElement('style');
+  css.textContent = 'body{background:#0A0A0A} h1{color:#FCEE0A}';
+  document.head.appendChild(css);
+  getComputedStyle(document.querySelector('h1')).color;
+`);
+await devtools.reload();
+</code></pre>
+        <p>这种“可操作 + 可观测 + 可回放”的能力，使调试流程标准化、自动化。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid">
+      <article class="card">
+        <h3>参考</h3>
+        <ul>
+          <li><a class="nav__link" href="https://modelcontextprotocol.io/" target="_blank" rel="noopener">MCP 官方网站</a></li>
+          <li><a class="nav__link" href="https://developer.chrome.com/docs/devtools" target="_blank" rel="noopener">Chrome DevTools 文档</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>返回 <a href="index.html">首页</a></p>
+  </div>
+</footer>
+</body>
+</html>
